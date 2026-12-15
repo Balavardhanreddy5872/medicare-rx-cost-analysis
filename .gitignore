@@ -1,0 +1,23 @@
+# Raw CMS downloads are large; re-download them with the Phase 1 script
+data/raw/*
+!data/raw/.gitkeep
+
+# DuckDB database files (rebuilt by run_all.py)
+*.duckdb
+*.duckdb.wal
+
+# Python environment and caches
+.venv/
+__pycache__/
+.pytest_cache/
+
+# Secrets and notebook / Mac clutter
+.env
+.ipynb_checkpoints/
+.DS_Store
+
+# Personal working notes (kept off GitHub)
+CLAUDE.md
+CLAUDE.local.md
+.claude/
+Medicare_Rx_Project_Guide.pdf
