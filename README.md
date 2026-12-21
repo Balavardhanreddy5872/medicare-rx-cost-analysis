@@ -24,11 +24,3 @@ python src/download.py            # downloads both CMS files into data/raw/ and 
 ```
 The raw files are not stored on GitHub (too big). See [data/SOURCES.md](data/SOURCES.md) for exactly which files are used.
 
-## Progress
-- [x] Phase 0: Setup
-- [x] Phase 1: Get the data
-- [ ] Phase 2: Load, check and profile
-- [ ] Phase 3: SQL staging, marts and tests
-- [ ] Phase 4: Analysis and statistics
-- [ ] Phase 5: Dashboard
-- [ ] Phase 6: Memo, README, demo
